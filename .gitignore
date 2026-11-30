@@ -402,15 +402,7 @@
 /AppData/Local/NVIDIA Corporation
 /AppData/Local/Ubisoft Game Launcher
 /AppData/Roaming/obs-studio/plugin_config
-/AppData/Local/b1/Saved_WeGame/Config
-/AppData/Local/b1/Saved_WeGame/Logs
-/AppData/Local/b1/Saved_WeGame/webcache_4147
-/AppData/Local/b1/Saved_WeGame/*.ushaderprecache
-/AppData/Local/b1/Saved_WeGame/PersistentDownloadDir/ArchiveSnapshot
-/AppData/Local/b1/Saved_WeGame/PersistentDownloadDir/GMCmdPack
-/AppData/Local/b1/Saved_WeGame/PersistentDownloadDir/*.lock
-/AppData/Local/b1/Saved_WeGame/PersistentDownloadDir/*.txt
-/AppData/Local/b1/Saved_WeGame/PersistentDownloadDir/*.ini
+/AppData/Local/b1/Saved_WeGame/
 /AppData/Local/Softdeluxe
 /Videos
 /3D Objects
@@ -938,3 +930,15 @@
 /AppData/Roaming/Crash Bandicoot(TM) N. Sane Trilogy/SAVE_OPTIONS.sav
 /AppData/Roaming/Crash Bandicoot(TM) N. Sane Trilogy/WindowData.sav
 /Saved Games/God of War Ragnarök/*/userpreferences
+/AppData/Roaming/SEGA/Judgment/Steam/*.ini
+/Documents/My Games/NieR_Automata/*.ini
+/Documents/My Games/NieR_Automata/SystemData.dat
+/AppData/Local/ProjectPBZ/Saved/PBZCrashes
+/AppData/Local/ProjectPBZ/Saved/Config
+/AppData/Local/ProjectPBZ/Saved/Logs
+/AppData/Local/ProjectPBZ/Saved/Krash
+/AppData/Local/ProjectPBZ/Saved/ProfileNLP
+/AppData/Local/ProjectPBZ/Saved/PSOHotfix
+/AppData/Local/ProjectPBZ/Saved/*.upipelinecache
+/AppData/Local/ProjectPBZ/Saved/*.txt
+/AppData/Local/com.epicgames.eglv2
