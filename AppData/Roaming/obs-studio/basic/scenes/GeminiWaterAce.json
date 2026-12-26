@@ -418,7 +418,7 @@
             "id": "text_gdiplus",
             "versioned_id": "text_gdiplus_v3",
             "settings": {
-                "text": "血污(赤痕)夜之仪式1周目无继承噩梦主角正传",
+                "text": "血污(赤痕)夜之仪式1周目无继承噩梦Bloodless",
                 "font": {
                     "face": "楷体",
                     "style": "Regular",
@@ -1074,12 +1074,12 @@
         },
         {
             "prev_ver": 553648131,
-            "name": "茶杯头手柄",
+            "name": "鬼武者剑之道手柄",
             "uuid": "7a85965f-34cb-4dc6-bb07-935be6231ba2",
             "id": "browser_source",
             "versioned_id": "browser_source",
             "settings": {
-                "url": "http://sb.plusii.com/ps/"
+                "url": "http://sb.plusii.com/ps"
             },
             "mixers": 255,
             "sync": 0,
@@ -1148,12 +1148,12 @@
         },
         {
             "prev_ver": 553648131,
-            "name": "雷曼传奇再叙手柄映射",
+            "name": "鬼武者剑之道手柄映射",
             "uuid": "f7572794-3498-4b0c-b247-9be807896e25",
             "id": "browser_source",
             "versioned_id": "browser_source",
             "settings": {
-                "url": "http://sb.plusii.com/ps5"
+                "url": "http://sb.plusii.com/ps"
             },
             "mixers": 255,
             "sync": 0,
@@ -2472,7 +2472,7 @@
             "id": "scene",
             "versioned_id": "scene",
             "settings": {
-                "id_counter": 2,
+                "id_counter": 3,
                 "custom_size": false,
                 "items": [
                     {
@@ -2584,6 +2584,61 @@
                             "duration": 0
                         },
                         "private_settings": {}
+                    },
+                    {
+                        "name": "鬼武者剑之道手柄",
+                        "source_uuid": "7a85965f-34cb-4dc6-bb07-935be6231ba2",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 3840.0,
+                            "y": 2160.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 3,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 19.0,
+                            "y": 1705.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7601852416992188,
+                            "y": 0.578703761100769
+                        },
+                        "scale": {
+                            "x": 0.7587500214576721,
+                            "y": 0.7583333253860474
+                        },
+                        "scale_rel": {
+                            "x": 0.7587500214576721,
+                            "y": 0.7583333253860474
+                        },
+                        "bounds": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "bounds_rel": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 300
+                        },
+                        "hide_transition": {
+                            "duration": 300
+                        },
+                        "private_settings": {}
                     }
                 ]
             },
@@ -2603,7 +2658,9 @@
                 "libobs.show_scene_item.1": [],
                 "libobs.hide_scene_item.1": [],
                 "libobs.show_scene_item.2": [],
-                "libobs.hide_scene_item.2": []
+                "libobs.hide_scene_item.2": [],
+                "libobs.show_scene_item.3": [],
+                "libobs.hide_scene_item.3": []
             },
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
@@ -3038,7 +3095,7 @@
                         "private_settings": {}
                     },
                     {
-                        "name": "茶杯头手柄",
+                        "name": "鬼武者剑之道手柄",
                         "source_uuid": "7a85965f-34cb-4dc6-bb07-935be6231ba2",
                         "visible": true,
                         "locked": false,
@@ -3396,7 +3453,7 @@
             "id": "scene",
             "versioned_id": "scene",
             "settings": {
-                "id_counter": 2,
+                "id_counter": 6,
                 "custom_size": false,
                 "items": [
                     {
@@ -3453,6 +3510,61 @@
                             "duration": 0
                         },
                         "private_settings": {}
+                    },
+                    {
+                        "name": "鬼武者剑之道手柄",
+                        "source_uuid": "7a85965f-34cb-4dc6-bb07-935be6231ba2",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 3840.0,
+                            "y": 2160.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 6,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 3040.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": 1.0370370149612427,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "bounds_rel": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 300
+                        },
+                        "hide_transition": {
+                            "duration": 300
+                        },
+                        "private_settings": {}
                     }
                 ]
             },
@@ -3470,7 +3582,9 @@
             "hotkeys": {
                 "OBSBasic.SelectScene": [],
                 "libobs.show_scene_item.2": [],
-                "libobs.hide_scene_item.2": []
+                "libobs.hide_scene_item.2": [],
+                "libobs.show_scene_item.6": [],
+                "libobs.hide_scene_item.6": []
             },
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
@@ -3692,7 +3806,7 @@
                         "private_settings": {}
                     },
                     {
-                        "name": "雷曼传奇再叙手柄映射",
+                        "name": "鬼武者剑之道手柄映射",
                         "source_uuid": "f7572794-3498-4b0c-b247-9be807896e25",
                         "visible": true,
                         "locked": false,
@@ -3852,8 +3966,8 @@
             "name": "双影奇境"
         }
     ],
-    "current_scene": "雷曼传奇再叙",
-    "current_program_scene": "雷曼传奇再叙",
+    "current_scene": "鬼武者剑之道",
+    "current_program_scene": "鬼武者剑之道",
     "canvases": [],
     "current_transition": "淡入淡出",
     "transition_duration": 300,
