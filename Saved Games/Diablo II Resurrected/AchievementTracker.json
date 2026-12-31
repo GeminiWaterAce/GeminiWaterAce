@@ -2,8 +2,48 @@
     "achievements": [
         {
             "id": 20,
-            "count": 5368709120,
+            "count": 548682334267,
             "target": 549755813887
+        },
+        {
+            "id": 1,
+            "count": 500,
+            "target": 500
+        },
+        {
+            "id": 2,
+            "count": 1365,
+            "target": 5000
+        },
+        {
+            "id": 3,
+            "count": 1365,
+            "target": 10000
+        },
+        {
+            "id": 4,
+            "count": 288106,
+            "target": 500000
+        },
+        {
+            "id": 5,
+            "count": 288106,
+            "target": 1000000
+        },
+        {
+            "id": 39,
+            "count": 26,
+            "target": 27
+        },
+        {
+            "id": 33,
+            "count": 10,
+            "target": 1000
+        },
+        {
+            "id": 11,
+            "count": 1,
+            "target": 1
         }
     ]
 }
